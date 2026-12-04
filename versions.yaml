@@ -7,8 +7,6 @@ cnpg:
   - "17.12"
   # renovate: datasource=docker depName=ghcr.io/cloudnative-pg/postgresql
   - "18.7"
-  # renovate: datasource=docker depName=ghcr.io/cloudnative-pg/postgresql
-  - "19.0"
 vectorchord:
   # renovate: datasource=github-releases depName=tensorchord/VectorChord
   - "1.1.1"
